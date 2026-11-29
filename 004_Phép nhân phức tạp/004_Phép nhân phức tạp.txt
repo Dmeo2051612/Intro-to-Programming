@@ -1,0 +1,12 @@
+ID : 004, Title : Phép nhân phức tạp
+Cho ba số nguyên a, b, c. Tính giá trị biểu thức : a * b % c(trong đó %là phép chia lấy dư).
+
+Đầu vào :
+Một dòng gồm ba số nguyên a, b, c(1 ≤a, b, c≤109)
+
+Đầu ra: 
+Một số nguyên duy nhất là giá trị của biểu thức.
+
+Ví dụ:
+Đầu vào     Đầu ra
+4 5 7        6
