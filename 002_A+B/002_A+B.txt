@@ -1,0 +1,12 @@
+ID : 002, Title : A+B
+Cho hai số nguyên A và B, hãy tính tổng của chúng!
+
+Đầu vào :
+Một dòng gồm hai số nguyên A và B. (-1000≤A, B≤1000)
+
+Đầu ra :
+Một số nguyên, là tổng của hai số nguyên A và B.
+
+Ví dụ:
+Đầu vào     Đầu ra
+6 9             15
