@@ -1,0 +1,16 @@
+ID : 003, Title : A/B
+Cho hai số nguyên A và B, hãy tính phần nguyên thương của chúng!
+
+Đầu vào :
+Một dòng gồm hai sốnguyên A và B. (1≤A, B≤1000)
+
+Đầu ra : 
+Một số nguyên, là phần nguyêncủa thương hai số nguyên A và B.
+
+Ví dụ:
+Đầu vào     Đầu ra
+96          1
+
+Giải thích : 
+9 / 6 = 1,5.
+Nên đáp án là 1
